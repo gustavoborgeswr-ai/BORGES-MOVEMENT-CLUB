@@ -1,0 +1,6 @@
+hall/ids.local
+hall/pub/
+hall/registro_testes/sha_pronto
+*.bak.html
+*.log
+node_modules/
