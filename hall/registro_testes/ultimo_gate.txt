@@ -1,0 +1,7 @@
+smoke.js           ok=9   falhas=0
+regras_teste.js    ok=13  falhas=0
+fase3_teste.js     ok=45  falhas=0
+fase4_teste.js     ok=45  falhas=0
+fase5_teste.js     ok=31  falhas=0
+fase6_teste.js     ok=27  falhas=0
+TOTAL suites=6 ok=170 falhas=0 suites_com_falha=0
